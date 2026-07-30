@@ -32,7 +32,7 @@
 		"typegen:workflows": "wrangler types ./workflows/src/env.d.ts -c ./workflows/wrangler.jsonc --no-include-runtime"
 	},
 	"devDependencies": {
-		"@better-auth/stripe": "^1.4.6",
+		"@better-auth/stripe": "^1.6.21",
 		"@cloudflare/containers": "^0.2.2",
 		"@cloudflare/vitest-pool-workers": "workspace:*",
 		"@cloudflare/workers-types": "catalog:default",
